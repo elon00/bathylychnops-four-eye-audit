@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bathylychnops_four_eye_audit_reentrancy_blocked
+#print axioms bathylychnops_four_eye_audit_underpaid_rejected
+#print axioms bathylychnops_four_eye_audit_zero_owner_rejected
+#print axioms bathylychnops_four_eye_audit_mint_preserves_cap
+#print axioms bathylychnops_four_eye_audit_mint_conserves_supply_diff
+end LeanVerify
